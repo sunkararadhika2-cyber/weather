@@ -22,8 +22,7 @@ const Weather = () => {
     setError('');
     setInputError('');
 
-    const apiUrl = `https://api.openweathermap.org/data/2.5/weather?q=${encodeURIComponent(cityName)}&appid=${apiKey}&units=metric`;
-    
+    const apiUrl = `https://api.openweathermap.org/data/2.5/weather?q=${cityName}&units=metric&appid=${apiKey}`;
     axios.get(apiUrl)
       .then((response) => {
         setWeather(response.data);
